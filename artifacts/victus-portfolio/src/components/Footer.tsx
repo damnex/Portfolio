@@ -8,7 +8,7 @@ const socials = [
   { icon: MessageCircle, href: "https://wa.me/919042492190", label: "WhatsApp" },
 ];
 
-const navLinks = ["Home", "About", "Skills", "Experience", "Projects", "Achievements", "Contact"];
+const navLinks = ["Home", "About", "Skills", "Experience", "Projects", "Achievements", "Workshops", "Contact"];
 
 export default function Footer() {
   const scrollTo = (id: string) => {

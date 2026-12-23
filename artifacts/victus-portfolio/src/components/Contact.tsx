@@ -76,7 +76,7 @@ export default function Contact() {
 
       <div className="max-w-7xl mx-auto w-full relative z-10">
         <div className="mb-12 sm:mb-16">
-          <div className="section-label">// SECTION_07</div>
+          <div className="section-label">// SECTION_08</div>
           <h2 className="section-title">INITIATE CONNECTION</h2>
           <div className="section-divider" />
           <p
